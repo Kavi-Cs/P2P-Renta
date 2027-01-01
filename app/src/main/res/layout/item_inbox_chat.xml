@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="12dp"
+    android:background="?attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true">
+
+    <ImageView
+        android:id="@+id/ivUserAvatar"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:src="@android:drawable/ic_menu_report_image"
+        android:background="@android:color/darker_gray" />
+
+    <TextView
+        android:id="@+id/tvUserName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toEndOf="@id/ivUserAvatar"
+        android:layout_marginStart="12dp"
+        android:text="User Name"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvLastMessage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_toEndOf="@id/ivUserAvatar"
+        android:layout_below="@id/tvUserName"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="4dp"
+        android:layout_toStartOf="@+id/tvChatTime"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:text="Still waiting for the action..."
+        android:textColor="#8E8E93"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/tvChatTime"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:text="21:43"
+        android:textColor="#8E8E93"
+        android:textSize="12sp" />
+</RelativeLayout>

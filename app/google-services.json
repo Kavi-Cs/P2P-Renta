@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "110042507635",
+    "firebase_url": "https://p2p-renta-default-rtdb.firebaseio.com",
+    "project_id": "p2p-renta",
+    "storage_bucket": "p2p-renta.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:110042507635:android:3f56a878f4b6dc29f57d06",
+        "android_client_info": {
+          "package_name": "com.rental.p2p"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "110042507635-b52m33uvujcb0ggg7vp8e01lfprbc0qq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.rental.p2p",
+            "certificate_hash": "a0cb4548f54b701326aeb2cfa1251f18823ddeec"
+          }
+        },
+        {
+          "client_id": "110042507635-6bc5dgvd3f7gglqo4e0nclrh99aaud56.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAvQv53eBmtIrydCuZdFKzYS8vg3x_R0Gc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "110042507635-6bc5dgvd3f7gglqo4e0nclrh99aaud56.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
