@@ -330,10 +330,10 @@ MAPS_API_KEY=your_google_maps_api_key_here
 ## ✍️ Author & Contact
 
 **Kaveesha Induwara** (Desaa T.K.I)
-University of Colombo — PH 3037 | s17229
+University of Colombo 
 
 [![GitHub](https://img.shields.io/badge/GitHub-Kavi--Cs-181717?style=flat-square&logo=github)](https://github.com/Kavi-Cs)
-📧 induwara@p2prenta.com
+📧 induwarabarca1899@.com
 
 <div align="center">
 
